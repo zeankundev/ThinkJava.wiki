@@ -1,4 +1,6 @@
 # Keyboard Binds
+**Go back to the home by clicking [here.](https://github.com/zeankundev/ThinkJava/wiki/Home)**
+</br>
 These tips are helpful if you want to access ThinkJava features in just one tap. Here are the keybinds.
 ## File tab
 * <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>N</kbd> - Create New Java Application
